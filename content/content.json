@@ -1,0 +1,255 @@
+{
+  "contact": {
+    "user": "info",
+    "domain": "norikoyamaguchi.com"
+  },
+  "socials": [
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "url": "https://www.instagram.com/norikoyamaguchi.official",
+      "icon": "assets/icons/instagram.svg"
+    },
+    {
+      "id": "pinterest",
+      "label": "Pinterest",
+      "url": "https://de.pinterest.com/norikoyamaguchi_official/",
+      "icon": "assets/icons/pinterest.svg"
+    },
+    {
+      "id": "facebook",
+      "label": "Facebook",
+      "url": "",
+      "icon": "assets/icons/facebook.svg",
+      "hidden": true
+    },
+    {
+      "id": "x",
+      "label": "X",
+      "url": "",
+      "icon": "assets/icons/x.svg",
+      "hidden": true
+    }
+  ],
+  "ui": {
+    "pause": "Pause slideshow",
+    "play": "Play slideshow",
+    "photo": "Photo",
+    "separator": ", ",
+    "colon": ": "
+  },
+  "sections": [
+    {
+      "id": "statement",
+      "type": "text",
+      "title": "Statement",
+      "body": []
+    },
+    {
+      "id": "grants",
+      "type": "list",
+      "title": "Grants / Awards / Residencies",
+      "groups": [
+        {
+          "year": "2008",
+          "items": [
+            "Agency for Cultural Affairs (BUNKA-CHO) Government of JAPAN Fellowship in Berlin 2008-2009"
+          ]
+        },
+        {
+          "year": "2007",
+          "items": [
+            "POLA ART FOUNDATION Fellowship in Berlin 2007-2008"
+          ]
+        },
+        {
+          "year": "2006",
+          "items": [
+            "Aomori Contemporary Art Centre Artist in Residence Program 2006/Autumn, Aomori, Japan"
+          ]
+        },
+        {
+          "year": "2004",
+          "items": [
+            "Schinkel-Progressive Residency Program, Zentralbueroberlin. Berlin, Germany"
+          ]
+        },
+        {
+          "year": "1996",
+          "items": [
+            "M.F.A. Thesis Exhibition, Salon de Printemps Prize for M.F.A. Graduation Project"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solo",
+      "type": "list",
+      "title": "Solo Exhibitions",
+      "groups": [
+        {
+          "year": "2006",
+          "items": [
+            "Maison Franco-Japonaise, Tokyo, Japan"
+          ]
+        },
+        {
+          "year": "2002, 05, 07",
+          "items": [
+            "Gallery Art Point, Tokyo, Japan"
+          ]
+        },
+        {
+          "year": "2001",
+          "items": [
+            "LIVE Gallery, Tokyo, Japan"
+          ]
+        },
+        {
+          "year": "2000",
+          "items": [
+            "Gallery ISOGAYA, Tokyo, Japan"
+          ]
+        },
+        {
+          "year": "1999",
+          "items": [
+            "Gallery Art Works, Mishima, Japan",
+            "Gallery KANRIN, Fukuoka, Japan"
+          ]
+        },
+        {
+          "year": "1998",
+          "items": [
+            "TOKI Art Space, Tokyo, Japan",
+            "Gallery U, Tokyo, Japan"
+          ]
+        },
+        {
+          "year": "1996, 97",
+          "items": [
+            "Moris Gallery, Tokyo, Japan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "group",
+      "type": "list",
+      "title": "Group Exhibitions",
+      "groups": [
+        {
+          "year": "2008",
+          "items": [
+            "Holland Paper Biennial 2008, Rijswijk Museum and CODA Museum / Netherlands",
+            "Who are our neighbours, Hotel MariaKapel, Hoorn / Netherlands",
+            "KUNSTINVASION, Blumengrossmarkt Berlin / Germany",
+            "Induction 08, gaswerk Weimar / Germany",
+            "‘2×Three Beauties – The Charites’, generalpublic Berlin / Germany"
+          ]
+        },
+        {
+          "year": "2007",
+          "items": [
+            "East Weaves West: Basketry from Japan and Scotland / Collins Gallery, Scotland"
+          ]
+        },
+        {
+          "year": "2006",
+          "items": [
+            "19th Basketry Exhibition, Nagoya, Japan",
+            "Greeting Card exhibition Progres, Beograd Senta Sokobanja, Serbia",
+            "‘Suspended’ The exhibition of Artist-In-Residence-Program 2006/Autumn, Aomori, Japan"
+          ]
+        },
+        {
+          "year": "2005",
+          "items": [
+            "13th International Tannan Art Festival 2005 Paper & Contemporary art of Asia",
+            "Basketry-Five artists’ exhibition, Gallery Sou, Sendai, Japan"
+          ]
+        },
+        {
+          "year": "2004",
+          "items": [
+            "WORKS ON PAPER/WORKS ON PAPER Snyderman-Works Galleries/Philadelphia, PA, USA",
+            "FIBER BIENNALE 2004 Snyderman-Works Galleries/Philadelphia, PA, USA",
+            "BASKETS Four Worlds Spread from the Fingertips, The Hiratsuka Museum of Art, Japan",
+            "SOFA New York/Chicago 2004 NY/IL, USA"
+          ]
+        },
+        {
+          "year": "2003",
+          "items": [
+            "Narrative and Fabrications Central Market Art Gallery/Lancaster, PA, USA"
+          ]
+        },
+        {
+          "year": "2002",
+          "items": [
+            "15th Basketry Exhibition, Tokyo, Japan"
+          ]
+        },
+        {
+          "year": "2001",
+          "items": [
+            "CGL Exhibition, Chiba, Japan",
+            "14th Basketry Exhibition, Tokyo, Japan"
+          ]
+        },
+        {
+          "year": "2000",
+          "items": [
+            "Fiber As Art, Part IX, Tokyo, Japan"
+          ]
+        },
+        {
+          "year": "1999",
+          "items": [
+            "12th Basketry Exhibition, Tokyo, Japan",
+            "Fiber As Art, Part VII, Tokyo, Japan",
+            "Artists Proof Exhibition, Tokyo, Japan",
+            "“Consecrate to You-” Exhibition, Tokyo, Japan"
+          ]
+        },
+        {
+          "year": "1998",
+          "items": [
+            "11th Basketry Exhibition, Tokyo, Japan",
+            "The 3rd Best Contemporary Artwork, City Galleries of Tokyo, Japan"
+          ]
+        },
+        {
+          "year": "1997",
+          "items": [
+            "Walking Museum, Takashimaya Times Square, Tokyo, Japan"
+          ]
+        },
+        {
+          "year": "1996",
+          "items": [
+            "M.F.A. Thesis Exhibition, Salon de Printemps Prize for M.F.A. Graduation Project"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "collections",
+      "type": "list",
+      "title": "Collections",
+      "groups": []
+    }
+  ],
+  "captions": {
+    "slide-01.jpg": {
+      "exhibition": "Solo Exhibition, Gallery Art Point in Ginza, Tokyo / Japan",
+      "year": "2005",
+      "photographer": "Hideto Nagatsuka"
+    },
+    "slide-02.jpg": {
+      "exhibition": "Solo Exhibition, Gallery Art Works, Shizuoka / Japan",
+      "year": "1999",
+      "photographer": "Hideto Nagatsuka"
+    }
+  }
+}
